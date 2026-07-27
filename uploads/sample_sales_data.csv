@@ -1,0 +1,54 @@
+Date,Sales,Profit,Units,Region,Category,Discount,Customer_Segment
+2023-01-01,15420,3084,142,North,Electronics,0.05,Corporate
+2023-01-08,12300,2460,98,South,Clothing,0.10,Consumer
+2023-01-15,18750,4687,215,East,Electronics,0.00,Corporate
+2023-01-22,9800,1470,76,West,Food,0.15,Home Office
+2023-01-29,22100,5525,189,North,Electronics,0.05,Consumer
+2023-02-05,11200,2240,88,South,Clothing,0.10,Consumer
+2023-02-12,19500,4875,201,East,Electronics,0.00,Corporate
+2023-02-19,8900,1335,65,West,Food,0.20,Home Office
+2023-02-26,24300,6075,212,North,Electronics,0.05,Corporate
+2023-03-05,13400,2680,105,South,Clothing,0.10,Consumer
+2023-03-12,21000,5250,198,East,Electronics,0.00,Corporate
+2023-03-19,10200,1530,79,West,Food,0.15,Home Office
+2023-03-26,25800,6450,231,North,Electronics,0.05,Consumer
+2023-04-02,14100,2820,112,South,Clothing,0.10,Consumer
+2023-04-09,22400,5600,208,East,Electronics,0.00,Corporate
+2023-04-16,11500,1725,88,West,Food,0.20,Home Office
+2023-04-23,27200,6800,245,North,Electronics,0.05,Corporate
+2023-04-30,15200,3040,121,South,Clothing,0.10,Consumer
+2023-05-07,23800,5950,219,East,Electronics,0.00,Corporate
+2023-05-14,12100,1815,93,West,Food,0.15,Home Office
+2023-05-21,28900,7225,261,North,Electronics,0.05,Consumer
+2023-05-28,16300,3260,130,South,Clothing,0.10,Consumer
+2023-06-04,25200,6300,231,East,Electronics,0.00,Corporate
+2023-06-11,13200,1980,101,West,Food,0.20,Home Office
+2023-06-18,30100,7525,271,North,Electronics,0.05,Corporate
+2023-06-25,17100,3420,138,South,Clothing,0.10,Consumer
+2023-07-02,26500,6625,241,East,Electronics,0.00,Corporate
+2023-07-09,14100,2115,108,West,Food,0.15,Home Office
+2023-07-16,31800,7950,285,North,Electronics,0.05,Consumer
+2023-07-23,18200,3640,147,South,Clothing,0.10,Consumer
+2023-07-30,27900,6975,254,East,Electronics,0.00,Corporate
+2023-08-06,15000,2250,115,West,Food,0.20,Home Office
+2023-08-13,33200,8300,299,North,Electronics,0.05,Corporate
+2023-08-20,19100,3820,155,South,Clothing,0.10,Consumer
+2023-08-27,29200,7300,267,East,Electronics,0.00,Corporate
+2023-09-03,15800,2370,121,West,Food,0.15,Home Office
+2023-09-10,34800,8700,313,North,Electronics,0.05,Consumer
+2023-09-17,20200,4040,164,South,Clothing,0.10,Consumer
+2023-09-24,30700,7675,281,East,Electronics,0.00,Corporate
+2023-10-01,16700,2505,128,West,Food,0.20,Home Office
+2023-10-08,36500,9125,328,North,Electronics,0.05,Corporate
+2023-10-15,21300,4260,173,South,Clothing,0.10,Consumer
+2023-10-22,32100,8025,294,East,Electronics,0.00,Corporate
+2023-10-29,17500,2625,134,West,Food,0.15,Home Office
+2023-11-05,85000,21250,412,North,Electronics,0.05,Consumer
+2023-11-12,22400,4480,182,South,Clothing,0.10,Consumer
+2023-11-19,33600,8400,308,East,Electronics,0.00,Corporate
+2023-11-26,18400,2760,141,West,Food,0.20,Home Office
+2023-12-03,40100,10025,362,North,Electronics,0.05,Corporate
+2023-12-10,23500,4700,191,South,Clothing,0.10,Consumer
+2023-12-17,35200,8800,322,East,Electronics,0.00,Corporate
+2023-12-24,19300,2895,148,West,Food,0.15,Home Office
+2023-12-31,42000,10500,381,North,Electronics,0.05,Consumer
